@@ -1,0 +1,20 @@
+# Core AI model (pinned to stable version for RPi)
+ultralytics==8.3.100
+
+# Video processing
+opencv-python>=4.8.0
+
+# System monitoring
+psutil>=5.9.0
+
+# Data handling 
+# Pinned to <2.0 because many Hailo & Ultralytics components 
+# are still transitioning to the NumPy 2.0 API.
+numpy<2.0.0
+pandas>=2.0.0
+
+# Plotting
+matplotlib>=3.7.0
+
+# Optional
+python-dateutil
